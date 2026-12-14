@@ -2,45 +2,25 @@
   "campo": "pascolo_6",
   "lat": 43.857701,
   "lon": 12.195839,
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "giorni": [
     {
-      "data": "2026-12-13",
-      "label": "Oggi",
-      "icona": "☁️",
-      "descrizione": "coperto",
-      "temp_max": 10.7,
-      "temp_min": 1.5,
-      "pioggia_mm": 0.0,
-      "wmo_code": 3
-    },
-    {
-      "data": "2026-12-14",
-      "label": "Domani",
-      "icona": "☁️",
-      "descrizione": "coperto",
-      "temp_max": 10.0,
-      "temp_min": 3.5,
-      "pioggia_mm": 0.0,
-      "wmo_code": 3
-    },
-    {
       "data": "2026-12-15",
-      "label": "Tue",
-      "icona": "🌤",
-      "descrizione": "prevalentemente sereno",
-      "temp_max": 11.4,
-      "temp_min": 3.2,
+      "label": "Domani",
+      "icona": "⛅",
+      "descrizione": "parzialmente nuvoloso",
+      "temp_max": 10.8,
+      "temp_min": 4.3,
       "pioggia_mm": 0.0,
-      "wmo_code": 1
+      "wmo_code": 2
     },
     {
       "data": "2026-12-16",
       "label": "Wed",
       "icona": "☁️",
       "descrizione": "coperto",
-      "temp_max": 10.7,
-      "temp_min": 3.0,
+      "temp_max": 11.3,
+      "temp_min": 4.1,
       "pioggia_mm": 0.0,
       "wmo_code": 3
     },
@@ -49,9 +29,9 @@
       "label": "Thu",
       "icona": "🌧",
       "descrizione": "pioggia leggera",
-      "temp_max": 12.6,
-      "temp_min": 6.9,
-      "pioggia_mm": 0.3,
+      "temp_max": 12.3,
+      "temp_min": 5.5,
+      "pioggia_mm": 1.7,
       "wmo_code": 61
     },
     {
@@ -59,9 +39,9 @@
       "label": "Fri",
       "icona": "🌧",
       "descrizione": "pioggia leggera",
-      "temp_max": 13.0,
-      "temp_min": 8.2,
-      "pioggia_mm": 3.3,
+      "temp_max": 12.3,
+      "temp_min": 8.6,
+      "pioggia_mm": 6.9,
       "wmo_code": 61
     },
     {
@@ -69,32 +49,52 @@
       "label": "Sat",
       "icona": "🌧",
       "descrizione": "pioggia leggera",
-      "temp_max": 12.5,
-      "temp_min": 10.1,
-      "pioggia_mm": 0.0,
+      "temp_max": 11.4,
+      "temp_min": 8.8,
+      "pioggia_mm": 1.4,
       "wmo_code": 61
+    },
+    {
+      "data": "2026-12-20",
+      "label": "Sun",
+      "icona": "🌧",
+      "descrizione": "pioggia leggera",
+      "temp_max": 13.0,
+      "temp_min": 8.9,
+      "pioggia_mm": 6.3,
+      "wmo_code": 61
+    },
+    {
+      "data": "2026-12-21",
+      "label": "Mon",
+      "icona": "🌦",
+      "descrizione": "pioviggine leggera",
+      "temp_max": 10.4,
+      "temp_min": 3.4,
+      "pioggia_mm": 0.6,
+      "wmo_code": 51
     }
   ],
   "prossimi_3gg": [
     {
-      "label": "Oggi",
-      "icona": "☁️",
-      "temp_max": 10.7,
-      "pioggia_mm": 0.0
-    },
-    {
       "label": "Domani",
-      "icona": "☁️",
-      "temp_max": 10.0,
+      "icona": "⛅",
+      "temp_max": 10.8,
       "pioggia_mm": 0.0
     },
     {
-      "label": "Tue",
-      "icona": "🌤",
-      "temp_max": 11.4,
+      "label": "Wed",
+      "icona": "☁️",
+      "temp_max": 11.3,
       "pioggia_mm": 0.0
+    },
+    {
+      "label": "Thu",
+      "icona": "🌧",
+      "temp_max": 12.3,
+      "pioggia_mm": 1.7
     }
   ],
-  "pioggia_7gg": 3.6,
-  "temp_media_7gg": 8.4
+  "pioggia_7gg": 16.9,
+  "temp_media_7gg": 8.9
 }
