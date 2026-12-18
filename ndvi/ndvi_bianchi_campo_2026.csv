@@ -118,3 +118,4 @@ date,mean_ndvi,mean_ndwi,delta_abs_ndvi,delta_abs_ndwi,campo,anno,source,ndvi_lo
 2026-12-03,0.8223422725935013,0.19364132033654952,,,bianchi_campo,2026,sentinel-2,,,
 2026-12-07,0.7401,,,,bianchi_campo,2026,sentinel-1-conformal,0.5395,0.9406,medium
 2026-12-08,0.7738520744376541,0.229292734874599,,,bianchi_campo,2026,sentinel-2,,,
+2026-12-10,0.7805673338733181,0.1304477959446067,,,bianchi_campo,2026,sentinel-2,,,
