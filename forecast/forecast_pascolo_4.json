@@ -2,99 +2,99 @@
   "campo": "pascolo_4",
   "lat": 43.852326,
   "lon": 12.19915,
-  "aggiornato": "2026-12-19",
+  "aggiornato": "2026-12-20",
   "giorni": [
     {
-      "data": "2026-12-19",
-      "label": "Oggi",
-      "icona": "🌦",
-      "descrizione": "rovesci leggeri",
-      "temp_max": 12.4,
-      "temp_min": 9.1,
-      "pioggia_mm": 12.4,
-      "wmo_code": 80
-    },
-    {
       "data": "2026-12-20",
-      "label": "Domani",
+      "label": "Oggi",
       "icona": "🌧",
       "descrizione": "rovesci",
-      "temp_max": 13.1,
-      "temp_min": 8.3,
-      "pioggia_mm": 26.4,
+      "temp_max": 13.5,
+      "temp_min": 8.9,
+      "pioggia_mm": 20.1,
       "wmo_code": 81
     },
     {
       "data": "2026-12-21",
-      "label": "Mon",
-      "icona": "⛈",
-      "descrizione": "temporale",
-      "temp_max": 9.2,
-      "temp_min": 5.0,
-      "pioggia_mm": 2.2,
-      "wmo_code": 95
+      "label": "Domani",
+      "icona": "🌦",
+      "descrizione": "rovesci leggeri",
+      "temp_max": 10.9,
+      "temp_min": 5.8,
+      "pioggia_mm": 0.3,
+      "wmo_code": 80
     },
     {
       "data": "2026-12-22",
       "label": "Tue",
-      "icona": "🌧",
-      "descrizione": "pioggia leggera",
-      "temp_max": 8.1,
-      "temp_min": 3.3,
-      "pioggia_mm": 3.3,
-      "wmo_code": 61
+      "icona": "🌦",
+      "descrizione": "rovesci leggeri",
+      "temp_max": 9.3,
+      "temp_min": 2.9,
+      "pioggia_mm": 1.2,
+      "wmo_code": 80
     },
     {
       "data": "2026-12-23",
       "label": "Wed",
-      "icona": "🌧",
-      "descrizione": "pioggia leggera",
-      "temp_max": 9.4,
-      "temp_min": 4.6,
-      "pioggia_mm": 1.2,
-      "wmo_code": 61
+      "icona": "🌫",
+      "descrizione": "nebbia",
+      "temp_max": 6.4,
+      "temp_min": 2.9,
+      "pioggia_mm": 0.0,
+      "wmo_code": 45
     },
     {
       "data": "2026-12-24",
       "label": "Thu",
-      "icona": "🌦",
-      "descrizione": "pioviggine leggera",
-      "temp_max": 5.5,
-      "temp_min": 3.2,
-      "pioggia_mm": 0.9,
-      "wmo_code": 51
+      "icona": "☁️",
+      "descrizione": "coperto",
+      "temp_max": 7.2,
+      "temp_min": 2.9,
+      "pioggia_mm": 0.0,
+      "wmo_code": 3
     },
     {
       "data": "2026-12-25",
       "label": "Fri",
-      "icona": "☁️",
-      "descrizione": "coperto",
-      "temp_max": 5.3,
-      "temp_min": 0.5,
+      "icona": "⛅",
+      "descrizione": "parzialmente nuvoloso",
+      "temp_max": 12.4,
+      "temp_min": 2.9,
       "pioggia_mm": 0.0,
-      "wmo_code": 3
+      "wmo_code": 2
+    },
+    {
+      "data": "2026-12-26",
+      "label": "Sat",
+      "icona": "🌤",
+      "descrizione": "prevalentemente sereno",
+      "temp_max": 13.5,
+      "temp_min": 1.7,
+      "pioggia_mm": 0.0,
+      "wmo_code": 1
     }
   ],
   "prossimi_3gg": [
     {
       "label": "Oggi",
-      "icona": "🌦",
-      "temp_max": 12.4,
-      "pioggia_mm": 12.4
+      "icona": "🌧",
+      "temp_max": 13.5,
+      "pioggia_mm": 20.1
     },
     {
       "label": "Domani",
-      "icona": "🌧",
-      "temp_max": 13.1,
-      "pioggia_mm": 26.4
+      "icona": "🌦",
+      "temp_max": 10.9,
+      "pioggia_mm": 0.3
     },
     {
-      "label": "Mon",
-      "icona": "⛈",
-      "temp_max": 9.2,
-      "pioggia_mm": 2.2
+      "label": "Tue",
+      "icona": "🌦",
+      "temp_max": 9.3,
+      "pioggia_mm": 1.2
     }
   ],
-  "pioggia_7gg": 46.4,
-  "temp_media_7gg": 6.9
+  "pioggia_7gg": 21.6,
+  "temp_media_7gg": 7.2
 }
