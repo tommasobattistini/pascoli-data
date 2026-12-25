@@ -1,5 +1,5 @@
 campo,generated_at,reference_date,date_forecast,horizon_days,days_in_future,mean_ndvi_forecast,ndvi_lower_90,ndvi_upper_90,conformal_margin,confidence,model_type,source
-pascolo_1,2026-12-24T13:59:43.555247+01:00,2026-12-17,2026-12-18,1,-6,0.8336,0.726,0.9412,0.1076,high,persistence,forecast-v1.1-hybrid
-pascolo_1,2026-12-24T13:59:43.565457+01:00,2026-12-17,2026-12-20,3,-4,0.7896,0.6794,0.8998,0.1102,medium,xgboost_v11,forecast-v1.1-hybrid
-pascolo_1,2026-12-24T13:59:43.576091+01:00,2026-12-17,2026-12-24,7,0,0.7262,0.5878,0.8646,0.1384,medium,xgboost_v11,forecast-v1.1-hybrid
-pascolo_1,2026-12-24T13:59:43.587412+01:00,2026-12-17,2026-12-31,14,7,0.8318,0.6874,0.9762,0.1444,medium,xgboost_v11,forecast-v1.1-hybrid
+pascolo_1,2026-12-25T13:55:05.576574+01:00,2026-12-17,2026-12-18,1,-7,0.8336,0.726,0.9412,0.1076,high,persistence,forecast-v1.1-hybrid
+pascolo_1,2026-12-25T13:55:05.583338+01:00,2026-12-17,2026-12-20,3,-5,0.7896,0.6794,0.8998,0.1102,medium,xgboost_v11,forecast-v1.1-hybrid
+pascolo_1,2026-12-25T13:55:05.590068+01:00,2026-12-17,2026-12-24,7,-1,0.7262,0.5878,0.8646,0.1384,medium,xgboost_v11,forecast-v1.1-hybrid
+pascolo_1,2026-12-25T13:55:05.596840+01:00,2026-12-17,2026-12-31,14,6,0.8258,0.6814,0.9702,0.1444,medium,xgboost_v11,forecast-v1.1-hybrid
