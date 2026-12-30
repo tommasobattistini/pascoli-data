@@ -2,99 +2,99 @@
   "campo": "bianchi_campo",
   "lat": 43.704728,
   "lon": 12.19271,
-  "aggiornato": "2026-12-29",
+  "aggiornato": "2026-12-30",
   "giorni": [
     {
-      "data": "2026-12-29",
-      "label": "Oggi",
-      "icona": "🌤",
-      "descrizione": "prevalentemente sereno",
-      "temp_max": 10.2,
-      "temp_min": 1.1,
-      "pioggia_mm": 0.0,
-      "wmo_code": 1
-    },
-    {
       "data": "2026-12-30",
-      "label": "Domani",
+      "label": "Oggi",
       "icona": "🌧",
       "descrizione": "pioggia leggera",
-      "temp_max": 8.4,
-      "temp_min": 5.1,
-      "pioggia_mm": 0.6,
+      "temp_max": 8.5,
+      "temp_min": 5.5,
+      "pioggia_mm": 0.3,
       "wmo_code": 61
     },
     {
       "data": "2026-12-31",
-      "label": "Thu",
-      "icona": "🌦",
-      "descrizione": "rovesci leggeri",
-      "temp_max": 11.0,
-      "temp_min": 5.8,
-      "pioggia_mm": 8.0,
-      "wmo_code": 80
+      "label": "Domani",
+      "icona": "🌧",
+      "descrizione": "rovesci",
+      "temp_max": 9.9,
+      "temp_min": 5.2,
+      "pioggia_mm": 12.0,
+      "wmo_code": 81
     },
     {
       "data": "2027-01-01",
       "label": "Fri",
       "icona": "🌧",
       "descrizione": "pioggia leggera",
-      "temp_max": 8.0,
-      "temp_min": 4.9,
-      "pioggia_mm": 0.9,
+      "temp_max": 8.4,
+      "temp_min": 4.1,
+      "pioggia_mm": 0.7,
       "wmo_code": 61
     },
     {
       "data": "2027-01-02",
       "label": "Sat",
       "icona": "🌧",
-      "descrizione": "pioggia leggera",
-      "temp_max": 11.0,
-      "temp_min": 6.9,
-      "pioggia_mm": 14.1,
-      "wmo_code": 61
+      "descrizione": "pioggia",
+      "temp_max": 9.8,
+      "temp_min": 7.3,
+      "pioggia_mm": 23.5,
+      "wmo_code": 63
     },
     {
       "data": "2027-01-03",
       "label": "Sun",
-      "icona": "🌦",
-      "descrizione": "rovesci leggeri",
-      "temp_max": 10.1,
-      "temp_min": 0.7,
-      "pioggia_mm": 29.4,
-      "wmo_code": 80
+      "icona": "🌨",
+      "descrizione": "neve",
+      "temp_max": 7.7,
+      "temp_min": -0.1,
+      "pioggia_mm": 15.9,
+      "wmo_code": 73
     },
     {
       "data": "2027-01-04",
       "label": "Mon",
-      "icona": "🌨",
-      "descrizione": "neve",
-      "temp_max": 3.6,
-      "temp_min": -3.2,
-      "pioggia_mm": 18.4,
-      "wmo_code": 73
+      "icona": "☁️",
+      "descrizione": "coperto",
+      "temp_max": 3.0,
+      "temp_min": -1.6,
+      "pioggia_mm": 0.0,
+      "wmo_code": 3
+    },
+    {
+      "data": "2027-01-05",
+      "label": "Tue",
+      "icona": "☁️",
+      "descrizione": "coperto",
+      "temp_max": 3.3,
+      "temp_min": -3.0,
+      "pioggia_mm": 0.3,
+      "wmo_code": 3
     }
   ],
   "prossimi_3gg": [
     {
       "label": "Oggi",
-      "icona": "🌤",
-      "temp_max": 10.2,
-      "pioggia_mm": 0.0
+      "icona": "🌧",
+      "temp_max": 8.5,
+      "pioggia_mm": 0.3
     },
     {
       "label": "Domani",
       "icona": "🌧",
-      "temp_max": 8.4,
-      "pioggia_mm": 0.6
+      "temp_max": 9.9,
+      "pioggia_mm": 12.0
     },
     {
-      "label": "Thu",
-      "icona": "🌦",
-      "temp_max": 11.0,
-      "pioggia_mm": 8.0
+      "label": "Fri",
+      "icona": "🌧",
+      "temp_max": 8.4,
+      "pioggia_mm": 0.7
     }
   ],
-  "pioggia_7gg": 71.4,
-  "temp_media_7gg": 6.0
+  "pioggia_7gg": 52.7,
+  "temp_media_7gg": 4.9
 }
